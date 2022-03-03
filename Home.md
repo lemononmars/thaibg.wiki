@@ -1,0 +1,1 @@
+* Welcome to the Thai Board Game Database wiki!
